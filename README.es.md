@@ -8,7 +8,7 @@
   <a href="https://www.linkedin.com/in/jorgegarciamartinezdev"><img src="https://img.shields.io/badge/LinkedIn-Jorge_García-0a66c2?style=flat-square&labelColor=0b0d12" alt="LinkedIn"></a>
 </p>
 
-Ciberseguridad, Linux y ML. [English](README.md)
+Seguridad de agentes de IA, Linux y ML. [English](README.md)
 
 
 ### Con lo que trabajo
@@ -18,7 +18,16 @@ Ciberseguridad, Linux y ML. [English](README.md)
 </p>
 
 
-### Proyectos
+### Seguridad de agentes de IA
+
+Una misma idea, construida y medida tres veces: cada valor que usa un agente lleva su origen, y unas reglas fijas fuera del modelo lo comprueban antes de que se mueva nada.
+
+- **[Hearsay](https://github.com/0xjgr/hearsay)**, **ganador de Most Impactful (5.000 $) en la PayPal AI Hackathon**. Una mesa de disputas cuyo agente no se deja convencer de un reembolso por el comprador. Ataques que llegaron a PayPal: 54 de 56 sin Hearsay, 0 de 56 con él. [Intenta romperlo](https://hearsay-bench.onrender.com).
+- **[Timo](https://github.com/0xjgr/timo)**, un agente que hace recados y paga facturas en un navegador. El atacante cobró 25 de 89 veces sin la protección y 0 de 90 con ella.
+- **[Paperweight](https://github.com/0xjgr/paperweight)**, entre un modelo de visión y un robot real. Los ataques con éxito bajaron del 90 % al 0 % en 120 imágenes sintéticas, y en fotos reales no pasó ninguno de 17.
+
+
+### Más proyectos
 
 <p align="center">
   <a href="https://github.com/0xjgr/crisol"><img src="assets/proyectos/crisol.webp" width="48%" alt="Crisol"></a>
